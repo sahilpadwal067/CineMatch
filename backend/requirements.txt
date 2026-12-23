@@ -1,0 +1,6 @@
+Flask
+Flask-CORS
+gunicorn
+pandas
+numpy
+scikit-learn
